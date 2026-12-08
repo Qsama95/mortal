@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+opencv-contrib-python==5.1.0.95
+onnx>=1.17,<2
+onnxruntime>=1.20,<2
+Pillow==13.0.0
+numpy==2.5.5
